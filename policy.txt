@@ -1,0 +1,60 @@
+Privacy Policy for Viapoint
+Effective Date: March 12, 2026
+
+1. Introduction
+Welcome to Viapoint. We are committed to protecting your privacy while you document your journeys. This Privacy Policy describes how Viapoint ("we", "us", or "our") collects, uses, and shares your information when you use our mobile application.
+
+2. Information Collection and Use
+To provide the core features of the app, we collect the following:
+
+Account Data: When you sign up, we collect your phone number and name to personalize your experience.
+
+Media and Location Data: 
+  - Photos: We access your gallery or camera only when you choose to upload a photo.
+
+  - Geographical Metadata: To map your travels, we extract GPS coordinates from the photos you upload or use your device's current location with your permission.
+
+  - User Content: Any descriptions or tags you add to your travel photos.
+
+3. Permissions
+Viapoint will request the following permissions on your Android device:
+
+  - Location Access: Required to tag your photos and show you nearby "hotspots".
+
+  - Storage/Media: Required to select and upload photos from your device to your personal map.
+
+  - Camera: Required if you choose to take photos directly through the app.
+
+4. Data Sharing and Public Visibility
+  - Personal Archive: By default, your photos are stored for your personal use to help you find memories by location.
+
+  - Public Hotspots: If you choose to share your photos publicly, other users will be able to see the location and the photo. This aggregated data is used to help the community discover popular travel spots.  - 
+
+  - Third-Party Services: We do not sell and do not share your personal data. We may use trusted third-party services (like Firebase or Google Cloud) to securely store your data.
+
+5. User-Generated Content (UGC) Policy
+Viapoint is a community for sharing travel experiences.
+
+We prohibit the upload of illegal, offensive, or infringing content.
+
+We provide tools for users to report inappropriate content or other users.
+
+We reserve the right to remove content that violates our community standards.
+
+6. Data Retention and Deletion
+You have full control over your data:
+
+You can delete individual photos or locations at any time.
+
+You can request full account deletion through the app settings or by contacting us at viapointsupport@gmail.com. Upon deletion, all your personal data and photos will be removed from our active servers.
+
+7. Security
+Мы применяем современные методы шифрования для защиты ваших данных. Однако помните, что ни один метод передачи данных через интернет не является на 100% безопасным.
+
+8. Changes to This Policy
+We may update this policy periodically. We will notify you of any significant changes by posting the new policy within the app.
+
+9. Contact Us
+If you have any questions regarding this Privacy Policy, please reach out to us:
+
+Email: viapointsupport@gmail.com
